@@ -19,7 +19,7 @@ slf4j = "2.0.20"
 jsch = "2.28.8"
 bouncycastle = "1.86"
 # SSH server for the mock (JVM only); eddsa gives it Ed25519 keys.
-sshd = "2.20.0"
+sshd = "2.20.1"
 eddsa = "0.3.0"
 
 # AndroidX (Google Maven)
